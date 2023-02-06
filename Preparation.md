@@ -26,4 +26,4 @@ Templates can be written using markdown or/and html - you can insert headings, l
 
 ## Settings
 
-The project settings are
+In the project settings you configure anything not related to the email itself, such as SMTP configuration, the API-Key. You can conduct critical operations there aswell, such as deleting or exporting your project.
