@@ -15,7 +15,7 @@ In the mail object you can now only configure the template that is going to be u
 }
 ```
 ### The "variables" object
-The variables object will hold all variables that are **non-recipient-specific** (as configured in the project). Here you can provide simple key-value objects but deeply nested objects aswell (set your path in the project with dot annotation, such as "event.title" in this example)
+The variables object will hold all variables that are **non-recipient-specific** (as configured in the project). Here you can provide simple key-value objects but deeply nested objects aswell (set your path in the project with dot annotation, such as "event.name" in this example)
 
 ```json
 {
